@@ -25,7 +25,7 @@ Game-wide data (meta, builds, patch notes) comes from a public daily file:
 
 ## Phone
 
-The Android app reads your reports from this PC over your home Wi-Fi:
+The Android app signs in with Steam on its own, or pairs with this PC by QR code to add map movement and item timings:
 [dota-analytics-android](https://github.com/kjegger16gulayao-dotcom/dota-analytics-android).
 
 ---
